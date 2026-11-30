@@ -2,87 +2,61 @@
 
 # Shane
 
-### Computer Vision / Python / Automation
+### Python / Automation / Terminal Tools
 
 Taiwan · NCNU · GitHub: `shanewu0907`
 
 [![GitHub followers](https://img.shields.io/github/followers/shanewu0907?style=for-the-badge&logo=github&label=Followers)](https://github.com/shanewu0907?tab=followers)
-[![GitHub stars](https://img.shields.io/github/stars/shanewu0907?style=for-the-badge&logo=github&label=Stars)](https://github.com/shanewu0907?tab=stars)
+[![GitHub stars](https://img.shields.io/github/stars/shanewu0907?style=for-the-badge&logo=github&label=Stars)](https://github.com/shanewu0907?tab=repositories)
 [![Profile views](https://komarev.com/ghpvc/?username=shanewu0907&style=for-the-badge&color=0e75b6)](https://github.com/shanewu0907)
 
 </div>
 
 ## About
 
-Hi, I'm Shane. I build practical tools with Python, computer vision, and automation.
+Hi, I'm Shane. I build practical tools with Python and JavaScript, from terminal programs to browser extensions.
 
-My recent work focuses on real-time screen or video analysis, YOLO-based detection, human pose visualization, and desktop UI tools for experiments and demos.
+My latest release is [kuai-terminal](https://github.com/shanewu0907/kuai-terminal), a terminal animation with standalone Linux and macOS builds.
 
 ## Current Focus
 
-- YOLO Pose for human keypoint detection and stick-figure visualization
-- Real-time screen capture and video analysis
-- PyQt desktop tools for model selection, capture preview, and experiment control
-- MediaPipe Hands for 21-point hand landmark detection
-- HSV color tracking as a non-AI comparison workflow
-- LocateAnything image grounding for screenshot and local image positioning
+- Terminal rendering in Python with Unicode block characters, truecolor, and adaptive sizing
+- Building and testing standalone packages with GitHub Actions
+- Manifest V3 browser extensions that connect to local services
 
 ## What I Build
 
-- Computer vision experiments that turn images, video, and screen captures into measurable results
-- Desktop tools that make AI workflows easier to test, compare, and present
-- Automation demos that connect detection results with practical UI actions
+- Terminal programs with native installers and automated tests
+- Browser extensions that connect everyday workflows to desktop apps
 
 ## Tech Stack
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/YOLO-111111?style=flat-square&logo=opencv&logoColor=white" alt="YOLO" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/PyQt-41CD52?style=flat-square&logo=qt&logoColor=white" alt="PyQt" />
-  <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white" alt="MediaPipe" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Shell" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/Automation-222222?style=flat-square&logo=windows-terminal&logoColor=white" alt="Automation" />
 </p>
 
 ## Featured Work
 
-### YoloPU
+### [kuai-terminal](https://github.com/shanewu0907/kuai-terminal)
 
-A computer vision experiment project for reading video or real-time screen input, detecting human keypoints with YOLO Pose, and displaying posture as a stick-figure skeleton.
+A rotating bag of Kuai Kuai, rendered in the terminal with colored block characters.
 
 It includes:
 
-- PyQt UI with capture preview, model selection, and experiment controls
-- YOLO detection viewer for selected application windows
-- Hand landmark detection with MediaPipe Hands
-- HSV color tracking for comparison experiments
-- LocateAnything screenshot and local image positioning
-- Safe YOLO demo flow for dataset generation, training, detection, center-point conversion, and click-result reporting
+- Standalone builds for Linux x86_64, macOS Apple Silicon, and macOS Intel, with no Python required
+- Half-block, quadrant, and sextant rendering in truecolor, 256 colors, or monochrome
+- Automatic sizing that follows the terminal window
+- Optional bash / zsh startup hook that backs up the shell config before editing
 
-### Public Repositories
+[Download the latest release](https://github.com/shanewu0907/kuai-terminal/releases/latest)
 
-- [`qrcodepro`](https://github.com/shanewu0907/qrcodepro): Python QR code project
-- [`motrix-expansion`](https://github.com/shanewu0907/motrix-expansion): Browser extension for sending downloads to Motrix / aria2
+### [motrix-expansion](https://github.com/shanewu0907/motrix-expansion)
 
-<div align="center">
-
-<a href="https://github.com/shanewu0907/qrcodepro">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=shanewu0907&repo=qrcodepro&theme=github_dark&hide_border=true" alt="qrcodepro" />
-</a>
-<a href="https://github.com/shanewu0907/motrix-expansion">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=shanewu0907&repo=motrix-expansion&theme=github_dark&hide_border=true" alt="motrix-expansion" />
-</a>
-
-</div>
-
-## GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=shanewu0907&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shanewu0907&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
-
-</div>
+Privacy policy and support information for my Motrix / aria2 browser extension. The source code is not public.
 
 ## Contact
 
